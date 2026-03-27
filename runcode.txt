@@ -1,0 +1,7 @@
+opem terminal
+
+
+open cmd
+
+cd Backend
+npm run dev
